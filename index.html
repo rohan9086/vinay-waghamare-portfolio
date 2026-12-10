@@ -3,314 +3,323 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>vinayak waghmare — no pc. just skill.</title>
-<meta name="description" content="Vinayak Waghmare — video editor & content strategist. High-retention reels, thumbnails that get clicked, organic growth. 4x MSME certified. Edited 100% on a phone.">
+<title>Vinayak Waghmare — Freelance Video Editor</title>
+<meta name="description" content="Hi, I'm Vinayak. Video editor, thumbnail designer and growth strategist from Maharashtra. 4x MSME certified. Available for work, remote-first, worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#fff6e9; --ink:#141310; --muted:#5c574d;
-  --yellow:#ffd400; --coral:#ff5c38; --violet:#7c5cff; --mint:#2ec4a6;
+  --bg:#f6f3ec; --card:#fffdf8; --ink:#171512; --muted:#7a756a; --faint:#a49d8f;
+  --line:#e3ddd0; --accent:#171512;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;font-size:16px;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-.hand{font-family:Caveat,cursive;font-weight:700}
-h1,h2,.chunk{font-family:Archivo,sans-serif;font-weight:900;text-transform:lowercase;line-height:.98;letter-spacing:-.01em}
-/* top bar */
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0 6px;flex-wrap:wrap}
-.logo{font-family:Archivo,sans-serif;font-weight:900;font-size:19px;text-transform:lowercase}
-.logo span{background:var(--yellow);border:2px solid var(--ink);padding:1px 8px;box-shadow:3px 3px 0 var(--ink);display:inline-block;transform:rotate(-2deg)}
-.topnav{display:flex;gap:20px;font-weight:500;font-size:14.5px}
-.topnav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--coral)}
-@media(max-width:720px){.topnav{display:none}}
-.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:15px;padding:13px 24px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--coral);transition:transform .15s ease,box-shadow .15s ease}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--coral)}
-.btn.pop{background:var(--yellow);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
-.btn.pop:hover{box-shadow:6px 6px 0 var(--ink)}
-.btn.sm{padding:9px 16px;font-size:13.5px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+/* nav */
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 0;flex-wrap:wrap}
+nav .links{display:flex;gap:26px;font-size:14px;font-weight:500;color:#3d3a33;flex-wrap:wrap}
+nav .links a:hover{color:#000;text-decoration:underline;text-underline-offset:4px}
+nav .clock{font-size:12.5px;color:var(--muted);letter-spacing:.04em;white-space:nowrap}
+@media(max-width:860px){nav .links{display:none}}
 /* hero */
-.hero{padding:44px 0 30px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
-@media(max-width:860px){.hero{grid-template-columns:1fr}}
-.hello{font-size:15px;font-weight:700}
-.hello span{background:var(--mint);border:2px solid var(--ink);padding:2px 10px;display:inline-block;transform:rotate(-1.5deg)}
-.hero h1{font-size:clamp(56px,9vw,104px);margin:18px 0 6px}
-.hero h1 .hl{background:var(--yellow);padding:0 12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.hero h1 .out{color:transparent;-webkit-text-stroke:2.5px var(--ink)}
-.squig{display:block;margin:4px 0 18px}
-.lede{font-size:clamp(17px,2.3vw,20px);max-width:34em;color:#2c2924}
-.lede b{background:linear-gradient(transparent 60%,#ffd400 60%,#ffd400 94%,transparent 94%)}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 6px}
-.chips span{font-size:13px;font-weight:700;border:2px solid var(--ink);padding:5px 12px;background:#fff}
-.chips span:nth-child(1){background:var(--yellow);transform:rotate(-1.5deg)}
-.chips span:nth-child(2){background:#ffd9d2;transform:rotate(1deg)}
-.chips span:nth-child(3){background:#e2dbff;transform:rotate(-1deg)}
-.chips span:nth-child(4){background:#c9f2e7;transform:rotate(1.5deg)}
-.btnrow{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
-.note{font-size:21px;color:var(--coral);transform:rotate(-2deg);display:inline-block;margin-top:14px}
-/* polaroid */
-.polaroid{position:relative;background:#fff;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:14px 14px 8px;transform:rotate(2deg)}
-.polaroid:before{content:"";position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-3deg);width:110px;height:30px;background:rgba(255,212,0,.75);border-left:2px dashed rgba(20,19,16,.25);border-right:2px dashed rgba(20,19,16,.25);z-index:2}
-.polaroid img{width:100%;aspect-ratio:3/3.3;object-fit:cover;object-position:center 18%}
-.polaroid figcaption{font-family:Caveat,cursive;font-weight:700;font-size:23px;text-align:center;padding:8px 0 4px}
-.spin-badge{position:absolute;bottom:-38px;left:-38px;width:124px;height:124px;z-index:3}
-.spin-badge svg{width:100%;height:100%;animation:spin 13s linear infinite}
-.spin-badge text{font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.3em;fill:var(--ink)}
-.spin-badge .core{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:27px}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.spin-badge svg{animation:none}}
-@media(max-width:860px){.spin-badge{left:-8px;bottom:-30px;width:104px;height:104px}}
-/* ticker */
-.ticker{background:var(--ink);color:#fff;transform:rotate(-1.2deg) scale(1.02);margin:52px 0 8px;overflow:hidden;padding:12px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
-.ttrack{display:flex;white-space:nowrap;width:max-content;animation:mq 22s linear infinite}
-.ttrack span{font-family:Archivo,sans-serif;font-weight:900;text-transform:lowercase;font-size:19px;padding:0 18px}
-.ttrack span i{font-style:normal;color:var(--yellow)}
-@keyframes mq{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.ttrack{animation:none}}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:38px 0 26px;min-height:72vh}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0;padding-top:16px}}
+.eyebrow{font-size:13px;font-weight:500;color:#3d3a33;display:flex;align-items:center;gap:8px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:#22a35a;display:inline-block;box-shadow:0 0 0 4px rgba(34,163,90,.18)}
+.hero h1{font-size:clamp(44px,6.4vw,76px);font-weight:700;letter-spacing:-.025em;line-height:1.06;margin-top:20px}
+.hero h1 .gray{color:#b3ab9c;font-weight:600}
+/* notebook flipper */
+.notebook{margin-top:22px;background:var(--card);border:1.5px solid #d8d2c2;border-radius:14px;box-shadow:0 14px 34px rgba(60,50,30,.14),0 3px 0 #e8e2d2;max-width:560px;position:relative;padding:34px 30px 26px;transform:rotate(-1.1deg)}
+.notebook:before{content:"";position:absolute;top:-11px;left:26px;right:26px;height:22px;background-image:radial-gradient(circle at 9px 11px,transparent 5.5px,#8f887a 6px,#8f887a 7.5px,transparent 8px);background-size:44px 22px;background-repeat:repeat-x}
+.notebook .role{font-size:clamp(30px,4.6vw,50px);font-weight:700;letter-spacing:-.02em;line-height:1.12;min-height:1.12em}
+.notebook .role span{display:inline-block;transition:opacity .32s ease,transform .32s ease}
+.notebook .role span.out{opacity:0;transform:translateY(14px) rotate(-1deg)}
+.notebook .count{position:absolute;right:22px;bottom:16px;font-size:12px;color:var(--faint);letter-spacing:.14em}
+.notebook .dots{position:absolute;left:30px;bottom:18px;display:flex;gap:6px}
+.notebook .dots i{width:6px;height:6px;border-radius:50%;background:#ddd6c6}
+.notebook .dots i.on{background:var(--ink)}
+.hero .sub{color:var(--muted);max-width:46ch;margin-top:26px;font-size:16.5px}
+.btnrow{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;padding:14px 14px 14px 26px;border-radius:999px;transition:transform .18s ease}
+.btn .arr{background:#fff;color:var(--ink);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid #cfc8b8;padding:14px 26px}
+.btn.ghost:hover{border-color:var(--ink)}
+/* photo */
+.photo{position:relative;justify-self:end;width:min(430px,100%)}
+@media(max-width:860px){.photo{justify-self:start}}
+.photo img{width:100%;aspect-ratio:3/3.55;object-fit:cover;object-position:center 16%;border-radius:22px;box-shadow:0 24px 50px rgba(60,50,30,.18)}
+.ability{position:absolute;left:18px;bottom:22px;background:rgba(23,21,18,.88);color:#fff;font-size:12.5px;font-weight:600;padding:8px 16px;border-radius:999px;backdrop-filter:blur(4px);transition:transform .18s ease}
+.ability:hover{transform:translateY(-2px)}
+.badge4x{position:absolute;top:18px;right:18px;background:#fff;border:1.5px solid var(--line);font-size:12px;font-weight:700;padding:7px 14px;border-radius:999px;box-shadow:0 8px 20px rgba(60,50,30,.12)}
+/* hero foot strip */
+.strip{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding:16px 0 6px;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.strip .dot{color:#22a35a}
 /* sections */
-section.blk{padding:66px 0 8px}
-.shead{margin-bottom:30px}
-.shead .tagline{font-family:Caveat,cursive;font-weight:700;font-size:24px;color:var(--coral);transform:rotate(-1.5deg);display:inline-block}
-.shead h2{font-size:clamp(36px,5.6vw,58px);margin-top:4px}
-.shead h2 .hl{background:var(--yellow);padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.shead h2 .hl.c{background:#ffd9d2}.shead h2 .hl.v{background:#e2dbff}.shead h2 .hl.m{background:#c9f2e7}
-.shead p.sub{color:var(--muted);margin-top:8px;max-width:56ch}
-/* cards */
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+section.blk{padding:78px 0 8px}
+.shead{margin-bottom:32px;display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.shead .kick{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.shead h2{font-size:clamp(32px,4.8vw,50px);font-weight:700;letter-spacing:-.022em;line-height:1.1;margin-top:8px}
+.shead h2 .gray{color:#b3ab9c}
+.shead .note{color:var(--muted);font-size:14.5px;max-width:34ch}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 @media(max-width:920px){.grid3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:580px){.grid3{grid-template-columns:1fr}}
-.card{background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);position:relative;transition:transform .18s ease,box-shadow .18s ease}
-a.card:hover{transform:translate(-2px,-3px) rotate(-.6deg);box-shadow:8px 9px 0 var(--ink)}
-.card img{width:100%;object-fit:cover;border-bottom:2px solid var(--ink)}
-.card .v{aspect-ratio:4/4.4;object-position:center 20%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease;position:relative}
+a.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(60,50,30,.14)}
+.card img{width:100%;object-fit:cover}
+.card .v{aspect-ratio:4/4.3;object-position:center 20%}
 .card .w{aspect-ratio:16/9}
-.card .cb{padding:14px 16px 16px}
-.card h3{font-family:Archivo,sans-serif;font-weight:900;font-size:17.5px;text-transform:lowercase;line-height:1.25}
+.card .cb{padding:16px 18px 18px}
+.card h3{font-size:16.5px;font-weight:700;letter-spacing:-.01em;line-height:1.35}
 .card .cb p{color:var(--muted);font-size:13.5px;margin-top:3px;display:flex;justify-content:space-between;gap:8px}
 .card .cb p b{color:var(--ink);white-space:nowrap}
-.sticker{position:absolute;top:-13px;left:-8px;z-index:2;background:var(--yellow);border:2px solid var(--ink);font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;transform:rotate(-4deg)}
-.sticker.coral{background:var(--coral);color:#fff;transform:rotate(3deg)}
-.sticker.violet{background:var(--violet);color:#fff}
-/* cover story */
-.cover{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;background:#fff;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--ink);margin-bottom:34px;overflow:hidden}
+.pill{position:absolute;top:14px;left:14px;background:rgba(23,21,18,.86);color:#fff;font-size:11.5px;font-weight:600;padding:6px 13px;border-radius:999px;z-index:2}
+/* cover */
+.cover{display:grid;grid-template-columns:.85fr 1.15fr;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-bottom:26px}
 @media(max-width:760px){.cover{grid-template-columns:1fr}}
-.cover img{width:100%;height:100%;min-height:320px;object-fit:cover;object-position:center 20%}
-.cover .ct{padding:30px 30px 26px}
-.cover .big{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(52px,7.6vw,82px);line-height:1;text-transform:lowercase}
-.cover .big span{color:var(--coral)}
-.cover h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;text-transform:lowercase;margin:8px 0 6px}
+.cover img{width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center 20%}
+.cover .ct{padding:38px 36px}
+.cover .big{font-size:clamp(50px,7vw,76px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.cover .big span{color:#b3ab9c;font-weight:600}
+.cover h3{font-size:23px;font-weight:700;margin:10px 0 6px;letter-spacing:-.015em}
 .cover p{color:var(--muted);max-width:48ch}
-.cover .hand{font-size:23px;color:var(--violet);display:inline-block;transform:rotate(-1.5deg);margin-top:12px}
+.link-arrow{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.link-arrow:hover{color:#000}
 /* services */
-.svc{background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:24px;position:relative}
-.svc:nth-child(1){box-shadow:5px 5px 0 var(--yellow)}
-.svc:nth-child(2){box-shadow:5px 5px 0 var(--coral)}
-.svc:nth-child(3){box-shadow:5px 5px 0 var(--violet)}
-.svc .emoji{font-size:30px}
-.svc h3{font-family:Archivo,sans-serif;font-weight:900;font-size:21px;text-transform:lowercase;margin:10px 0 5px;line-height:1.25}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;transition:transform .22s ease,box-shadow .22s ease}
+.svc:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(60,50,30,.12)}
+.svc .no{font-size:12.5px;font-weight:700;letter-spacing:.16em;color:var(--faint)}
+.svc h3{font-size:20px;font-weight:700;letter-spacing:-.015em;margin:10px 0 6px;line-height:1.3}
 .svc p{color:var(--muted);font-size:14.5px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0 18px}
-.tags span{font-size:12.5px;font-weight:700;border:2px solid var(--ink);padding:3px 10px;background:var(--bg)}
-.book{font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--yellow)}
-.book:hover{text-decoration-color:var(--coral)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.tags span{font-size:12.5px;font-weight:500;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--bg)}
 /* about */
-.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:42px;align-items:start}
+.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:46px;align-items:start}
 @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
-.story{color:#2c2924;font-size:16.5px}
-.story p+p{margin-top:12px}
-.pull{font-family:Archivo,sans-serif;font-weight:900;text-transform:lowercase;font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin-top:26px}
-.pull span{background:var(--yellow);padding:0 8px}
-.stats{display:flex;flex-direction:column;gap:16px}
-.stat{background:#fff;border:2px solid var(--ink);padding:16px 20px;display:flex;gap:18px;align-items:center}
-.stat:nth-child(1){box-shadow:5px 5px 0 var(--yellow);transform:rotate(-.8deg)}
-.stat:nth-child(2){box-shadow:5px 5px 0 var(--mint);transform:rotate(.8deg)}
-.stat:nth-child(3){box-shadow:5px 5px 0 var(--coral);transform:rotate(-.8deg)}
-.stat .n{font-family:Archivo,sans-serif;font-weight:900;font-size:34px;min-width:82px}
+.story{color:#3d3a33;font-size:16.5px}
+.story p+p{margin-top:13px}
+.story b{color:var(--ink)}
+.pull{font-size:clamp(24px,3.4vw,32px);font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-top:28px}
+.pull span{color:#b3ab9c}
+.stats{display:flex;flex-direction:column;gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;display:flex;gap:18px;align-items:center}
+.stat .n{font-size:32px;font-weight:800;letter-spacing:-.02em;min-width:84px}
 .stat h4{font-size:15px}
 .stat p{color:var(--muted);font-size:13.5px}
 /* certs */
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 @media(max-width:680px){.grid2{grid-template-columns:1fr}}
 /* contact */
-.contact{margin:70px 0 0;background:var(--ink);color:#fff;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--yellow);padding:56px 28px;text-align:center;position:relative}
-.contact h2{font-size:clamp(36px,6vw,60px)}
-.contact h2 span{color:var(--yellow)}
-.contact p{color:#cfc9ba;margin:14px auto 26px;max-width:50ch}
-.contact .btnrow{justify-content:center}
-.contact .btn{background:#fff;color:var(--ink);box-shadow:4px 4px 0 var(--coral)}
-.contact .btn.pop{background:var(--yellow);color:var(--ink);box-shadow:4px 4px 0 var(--coral)}
-footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px}
-footer .hand{font-size:20px;color:var(--coral)}
+.contact{margin:78px 0 0;background:var(--ink);color:#f6f3ec;border-radius:26px;padding:64px 30px;text-align:center}
+.contact .kick{font-size:12.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#a49d8f}
+.contact h2{font-size:clamp(34px,5.6vw,58px);font-weight:700;letter-spacing:-.025em;line-height:1.12;margin-top:12px}
+.contact h2 .gray{color:#8a8474}
+.contact p{color:#c9c3b4;margin:16px auto 30px;max-width:50ch}
+.contact .btnrow{justify-content:center;margin-top:0}
+.contact .btn{background:#fff;color:var(--ink)}
+.contact .btn .arr{background:var(--ink);color:#fff}
+.contact .btn.ghost{background:transparent;color:#f6f3ec;border-color:#4a463d}
+footer{padding:30px 0 42px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 .wa-float{display:none}
-@media(max-width:760px){.wa-float{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:70;background:var(--yellow);color:var(--ink);text-align:center;font-weight:700;font-size:15.5px;padding:15px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}body{padding-bottom:80px}}
+@media(max-width:760px){.wa-float{display:block;position:fixed;left:16px;right:16px;bottom:16px;z-index:70;background:var(--ink);color:#fff;text-align:center;font-weight:600;font-size:15px;padding:16px;border-radius:999px;box-shadow:0 14px 30px rgba(23,21,18,.3)}body{padding-bottom:84px}}
 </style>
 </head>
 <body>
 
 <div class="wrap">
-  <div class="topbar">
-    <a class="logo" href="#top">vinayak <span>waghmare</span></a>
-    <nav class="topnav">
-      <a href="#edits">the work</a><a href="#thumbnails">thumbnails</a><a href="#services">services</a><a href="#about">about</a><a href="#credentials">proof</a>
-    </nav>
-    <a class="btn sm pop" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20work%20with%20you%20on%20my%20content." target="_blank" rel="noopener">hire me →</a>
-  </div>
+  <nav>
+    <div class="links">
+      <a href="#top">Home</a>
+      <a href="#edits">Video Editing</a>
+      <a href="#thumbnails">Thumbnail Design</a>
+      <a href="#services">Instagram Growth</a>
+      <a href="#about">My Story</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="clock" id="clock">Local time — Maharashtra, India</div>
+  </nav>
 
   <!-- HERO -->
   <div class="hero" id="top">
     <div>
-      <p class="hello"><span>yo, i'm vinayak 👋</span></p>
-      <h1>edits that<br><span class="hl">stop</span> the<br><span class="out">scroll.</span></h1>
-      <svg class="squig" width="220" height="14" viewBox="0 0 220 14" fill="none" aria-hidden="true"><path d="M3 10 Q 30 2, 55 9 T 110 9 T 165 9 T 217 8" stroke="#ff5c38" stroke-width="5" stroke-linecap="round"/></svg>
-      <p class="lede">video editor + thumbnail designer + growth guy from maharashtra. everything here was cut on a <b>phone</b> — no pc, just skill. 4x MSME certified, btw.</p>
-      <div class="chips"><span>🎬 reels &amp; shorts</span><span>🖼️ thumbnails</span><span>📈 ig growth</span><span>🤖 ai motion</span></div>
+      <p class="eyebrow"><i></i> Independent Freelancer</p>
+      <h1>Hi, I'm Vinayak.<br><span class="gray">I am a</span></h1>
+      <div class="notebook" aria-label="Roles">
+        <p class="role"><span id="roleText">Video Editor</span></p>
+        <div class="dots" id="roleDots"></div>
+        <span class="count" id="roleCount">01 / 05</span>
+      </div>
+      <p class="sub">High-retention edits and scroll-stopping visuals for creators, coaches and brands — edited 100% on a phone. No PC. Just skill.</p>
       <div class="btnrow">
-        <a class="btn pop" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20work%20with%20you%20on%20my%20content." target="_blank" rel="noopener">whatsapp me</a>
-        <a class="btn" href="#edits">see the work ↓</a>
+        <a class="btn" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20start%20a%20project%20with%20you." target="_blank" rel="noopener">Start a project <span class="arr">→</span></a>
+        <a class="btn ghost" href="#edits">See my work</a>
       </div>
-      <span class="note hand">psst — top reel crossed 1.5k likes ↓</span>
     </div>
-    <figure class="polaroid">
+    <figure class="photo">
       <img src="hero.jpg" alt="Vinayak Waghmare">
-      <figcaption>that's me. yes, the edits are real.</figcaption>
-      <div class="spin-badge" aria-hidden="true">
-        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><circle cx="60" cy="60" r="58" fill="#ffd400" stroke="#141310" stroke-width="2"/><text><textPath href="#circ">NO PC · JUST SKILL · NO PC · JUST SKILL ·</textPath></text></svg>
-        <div class="core">▶</div>
-      </div>
+      <span class="badge4x">4x MSME Certified</span>
+      <a class="ability" href="#services">My ability card</a>
     </figure>
   </div>
-</div>
 
-<div class="ticker" aria-hidden="true">
-  <div class="ttrack" id="ttrack">
-    <span>reels <i>✦</i></span><span>thumbnails <i>✦</i></span><span>ig growth <i>✦</i></span><span>ai motion <i>✦</i></span><span>no pc just skill <i>✦</i></span><span>capcut pro <i>✦</i></span><span>alight motion <i>✦</i></span><span>4x msme certified <i>✦</i></span>
+  <div class="strip">
+    <span><span class="dot">●</span> Available for work</span>
+    <span>Remote-first, worldwide</span>
+    <span>Scroll to explore ↓</span>
   </div>
-</div>
 
-<div class="wrap">
   <!-- EDITS -->
   <section class="blk" id="edits">
-    <div class="shead">
-      <span class="tagline">the receipts ↓</span>
-      <h2>the <span class="hl">work</span></h2>
-      <p class="sub">real reels, live on instagram. tap any of them — they actually exist.</p>
+    <div class="shead reveal">
+      <div><p class="kick">01 — Featured Edits</p><h2>Made to <span class="gray">hold attention.</span></h2></div>
+      <p class="note">Real reels, live on Instagram. Tap any of them.</p>
     </div>
 
-    <div class="cover">
+    <div class="cover reveal">
       <a href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener"><img src="work/no-pc-needed.jpg" alt="No PC Needed reel"></a>
       <div class="ct">
-        <span class="sticker" style="position:static;display:inline-block">⭐ most loved</span>
-        <p class="big" style="margin-top:14px">1,537 <span>likes</span></p>
-        <h3>no pc needed — just pure skill</h3>
-        <p>edited 100% on mobile in alight motion. clean cuts, retention pacing, zero desktop involved. this one reel explains the whole portfolio.</p>
-        <span class="hand">this is the one everyone asks about →</span>
-        <p style="margin-top:14px"><a class="book" href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener">watch it ↗</a></p>
+        <span class="pill" style="position:static;display:inline-block">Most loved</span>
+        <p class="big" style="margin-top:16px">1,537 <span>likes</span></p>
+        <h3>No PC Needed — Just Pure Skill</h3>
+        <p>Edited 100% on mobile in Alight Motion. Clean cuts, retention pacing, zero desktop involved. This one reel explains the whole portfolio.</p>
+        <p style="margin-top:16px"><a class="link-arrow" href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener">Watch the reel ↗</a></p>
       </div>
     </div>
 
     <div class="grid3">
-      <a class="card" href="https://www.instagram.com/reel/De60fyzsOfz/" target="_blank" rel="noopener"><span class="sticker coral">client work</span><img class="v" src="work/freelance-project.jpg" alt="Freelance project edit"><div class="cb"><h3>freelance project edit</h3><p><span>client reel · android</span><b>watch ↗</b></p></div></a>
-      <a class="card" href="https://www.instagram.com/reel/De-_ba2Mey0/" target="_blank" rel="noopener"><img class="v" src="work/dreams-come-true.jpg" alt="Dreams Come True reel"><div class="cb"><h3>dreams come true</h3><p><span>story reel</span><b>156 likes</b></p></div></a>
-      <a class="card" href="https://www.instagram.com/reel/DfkPRuQMrh_/" target="_blank" rel="noopener"><img class="v" src="work/my-story.jpg" alt="My Story reel"><div class="cb"><h3>my story — student to editor</h3><p><span>personal story</span><b>watch ↗</b></p></div></a>
-      <a class="card" href="https://www.instagram.com/reel/DfTdt1VsD06/" target="_blank" rel="noopener"><img class="v" src="work/degree-vs-business.jpg" alt="Degree vs Business reel"><div class="cb"><h3>degree vs business</h3><p><span>motivation · marathi</span><b>watch ↗</b></p></div></a>
-      <a class="card" href="https://www.instagram.com/p/DejtL_CEx6-/" target="_blank" rel="noopener"><img class="v" src="work/photo-series.jpg" alt="Photo series post"><div class="cb"><h3>photo series</h3><p><span>carousel post</span><b>105 likes</b></p></div></a>
-      <div class="card" style="background:var(--yellow)"><div class="cb" style="padding:26px 20px"><h3 style="font-size:22px">your reel could be here 👀</h3><p style="display:block;color:#3d382c;margin-top:8px">one dm away. tell me about your page.</p><p style="margin-top:16px"><a class="book" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20Video%20Editing%20%26%20AI%20Motion%20service." target="_blank" rel="noopener">dm "EDIT" →</a></p></div></div>
+      <a class="card reveal" href="https://www.instagram.com/reel/De60fyzsOfz/" target="_blank" rel="noopener"><span class="pill">Client work</span><img class="v" src="work/freelance-project.jpg" alt="Freelance project edit"><div class="cb"><h3>Freelance Project Edit</h3><p><span>Client reel · Edited on Android</span><b>Watch ↗</b></p></div></a>
+      <a class="card reveal" href="https://www.instagram.com/reel/De-_ba2Mey0/" target="_blank" rel="noopener"><img class="v" src="work/dreams-come-true.jpg" alt="Dreams Come True reel"><div class="cb"><h3>Dreams Come True</h3><p><span>Story reel</span><b>156 likes</b></p></div></a>
+      <a class="card reveal" href="https://www.instagram.com/reel/DfkPRuQMrh_/" target="_blank" rel="noopener"><img class="v" src="work/my-story.jpg" alt="My Story reel"><div class="cb"><h3>My Story — Student to Editor</h3><p><span>Personal story reel</span><b>Watch ↗</b></p></div></a>
+      <a class="card reveal" href="https://www.instagram.com/reel/DfTdt1VsD06/" target="_blank" rel="noopener"><img class="v" src="work/degree-vs-business.jpg" alt="Degree vs Business reel"><div class="cb"><h3>Degree vs Business</h3><p><span>Motivation reel · Marathi</span><b>Watch ↗</b></p></div></a>
+      <a class="card reveal" href="https://www.instagram.com/p/DejtL_CEx6-/" target="_blank" rel="noopener"><img class="v" src="work/photo-series.jpg" alt="Photo series post"><div class="cb"><h3>Photo Series</h3><p><span>Carousel post</span><b>105 likes</b></p></div></a>
+      <div class="card reveal"><div class="cb" style="padding:30px 24px"><h3 style="font-size:21px">Your reel could be here.</h3><p style="display:block;margin-top:8px">One message away. Tell me about your page.</p><p style="margin-top:18px"><a class="link-arrow" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20Video%20Editing%20%26%20AI%20Motion%20service." target="_blank" rel="noopener">DM "EDIT" →</a></p></div></div>
     </div>
   </section>
 
   <!-- THUMBNAILS -->
   <section class="blk" id="thumbnails">
-    <div class="shead">
-      <span class="tagline">built for the click, fr</span>
-      <h2><span class="hl c">thumbnails</span> that get clicked</h2>
-      <p class="sub">five originals. no templates, no copy-paste faces.</p>
+    <div class="shead reveal">
+      <div><p class="kick">02 — Thumbnail Design</p><h2>Built for <span class="gray">the click.</span></h2></div>
+      <p class="note">Five original visuals. No templates.</p>
     </div>
     <div class="grid3">
-      <div class="card"><img class="w" src="thumbs/ai-jobs.jpg" alt="AI Jobs thumbnail"><div class="cb"><h3>ai jobs</h3><p><span>ai careers</span><b>youtube</b></p></div></div>
-      <div class="card"><img class="w" src="thumbs/the-future.jpg" alt="The Future thumbnail"><div class="cb"><h3>the future</h3><p><span>ai &amp; jobs</span><b>youtube</b></p></div></div>
-      <div class="card"><img class="w" src="thumbs/ai-era.jpg" alt="AI Era thumbnail"><div class="cb"><h3>ai era</h3><p><span>ai industry</span><b>youtube</b></p></div></div>
-      <div class="card"><img class="w" src="thumbs/freelance-growth.jpg" alt="Freelance Growth thumbnail"><div class="cb"><h3>freelance growth</h3><p><span>freelancing</span><b>youtube</b></p></div></div>
-      <div class="card"><img class="w" src="thumbs/phone-war.jpg" alt="Phone War thumbnail"><div class="cb"><h3>phone war</h3><p><span>smartphone comparison</span><b>youtube</b></p></div></div>
-      <div class="card" style="background:#e2dbff"><div class="cb" style="padding:26px 20px"><h3 style="font-size:22px">+ posters &amp; carousels</h3><p style="display:block;color:#3d382c;margin-top:8px">full design support for your content package.</p><p style="margin-top:16px"><a class="book" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20High-CTR%20Graphic%20Design%20service." target="_blank" rel="noopener">ask me →</a></p></div></div>
+      <div class="card reveal"><img class="w" src="thumbs/ai-jobs.jpg" alt="AI Jobs thumbnail"><div class="cb"><h3>AI Jobs</h3><p><span>AI Careers</span><b>YouTube</b></p></div></div>
+      <div class="card reveal"><img class="w" src="thumbs/the-future.jpg" alt="The Future thumbnail"><div class="cb"><h3>The Future</h3><p><span>AI &amp; Jobs</span><b>YouTube</b></p></div></div>
+      <div class="card reveal"><img class="w" src="thumbs/ai-era.jpg" alt="AI Era thumbnail"><div class="cb"><h3>AI Era</h3><p><span>AI Industry</span><b>YouTube</b></p></div></div>
+      <div class="card reveal"><img class="w" src="thumbs/freelance-growth.jpg" alt="Freelance Growth thumbnail"><div class="cb"><h3>Freelance Growth</h3><p><span>Freelancing</span><b>YouTube</b></p></div></div>
+      <div class="card reveal"><img class="w" src="thumbs/phone-war.jpg" alt="Phone War thumbnail"><div class="cb"><h3>Phone War</h3><p><span>Smartphone Comparison</span><b>YouTube</b></p></div></div>
+      <div class="card reveal"><div class="cb" style="padding:30px 24px"><h3 style="font-size:21px">+ Posters &amp; Carousels</h3><p style="display:block;margin-top:8px">Full design support for your content package.</p><p style="margin-top:18px"><a class="link-arrow" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20High-CTR%20Graphic%20Design%20service." target="_blank" rel="noopener">Ask me →</a></p></div></div>
     </div>
   </section>
 
   <!-- SERVICES -->
   <section class="blk" id="services">
-    <div class="shead">
-      <span class="tagline">pick your fighter</span>
-      <h2>what i <span class="hl v">actually do</span></h2>
-      <p class="sub">book one service, or lock a monthly retainer and forget about content stress.</p>
+    <div class="shead reveal">
+      <div><p class="kick">03 — Services</p><h2>What I <span class="gray">actually do.</span></h2></div>
+      <p class="note">Book one service, or a monthly retainer.</p>
     </div>
     <div class="grid3">
-      <div class="svc"><div class="emoji">🎬</div><h3>video editing &amp; ai motion</h3><p>scroll-stopping reels &amp; shorts engineered for watch-time.</p><div class="tags"><span>reels &amp; shorts</span><span>ai motion</span><span>sound design</span><span>retention pacing</span></div><a class="book" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20Video%20Editing%20%26%20AI%20Motion%20service." target="_blank" rel="noopener">book this →</a></div>
-      <div class="svc"><div class="emoji">🖼️</div><h3>high-ctr graphic design</h3><p>thumbnails, posters &amp; carousels people can't not click.</p><div class="tags"><span>thumbnails</span><span>posters</span><span>reel covers</span><span>carousels</span></div><a class="book" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20High-CTR%20Graphic%20Design%20service." target="_blank" rel="noopener">book this →</a></div>
-      <div class="svc"><div class="emoji">📈</div><h3>social media growth</h3><p>viral hooks, scripting, profile positioning &amp; organic leads.</p><div class="tags"><span>viral hooks</span><span>scripting</span><span>positioning</span><span>organic leads</span></div><a class="book" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20Social%20Media%20Growth%20(SMM)%20service." target="_blank" rel="noopener">book this →</a></div>
+      <div class="svc reveal"><p class="no">01</p><h3>Video Editing &amp; AI Motion</h3><p>Scroll-stopping Reels &amp; Shorts engineered for watch-time.</p><div class="tags"><span>Reels &amp; Shorts</span><span>AI Motion Graphics</span><span>Sound Design</span><span>Retention Pacing</span></div><a class="link-arrow" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20Video%20Editing%20%26%20AI%20Motion%20service." target="_blank" rel="noopener">Book this service →</a></div>
+      <div class="svc reveal"><p class="no">02</p><h3>High-CTR Graphic Design</h3><p>Click-worthy YouTube thumbnails, posters &amp; carousels.</p><div class="tags"><span>YouTube Thumbnails</span><span>Posters</span><span>Reel Covers</span><span>Carousels</span></div><a class="link-arrow" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20High-CTR%20Graphic%20Design%20service." target="_blank" rel="noopener">Book this service →</a></div>
+      <div class="svc reveal"><p class="no">03</p><h3>Social Media Growth (SMM)</h3><p>Viral hooks, scripting, profile positioning &amp; organic leads.</p><div class="tags"><span>Viral Hooks</span><span>Scripting</span><span>Profile Positioning</span><span>Organic Leads</span></div><a class="link-arrow" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20book%20your%20Social%20Media%20Growth%20(SMM)%20service." target="_blank" rel="noopener">Book this service →</a></div>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section class="blk" id="about">
-    <div class="shead">
-      <span class="tagline">the lore</span>
-      <h2>student mindset.<br><span class="hl m">agency-grade</span> execution.</h2>
+    <div class="shead reveal">
+      <div><p class="kick">04 — My Story</p><h2>Student mindset. <span class="gray">Agency-grade execution.</span></h2></div>
     </div>
     <div class="about-grid">
-      <div class="story">
+      <div class="story reveal">
         <p>I'm <b>Vinayak Waghmare</b> — a student turned self-made freelance creative strategist from Maharashtra.</p>
         <p>What started with <b>one phone, free tools, and a stubborn obsession with retention</b> has grown into a complete content system — scripting, editing, thumbnails, and organic growth.</p>
         <p>I don't chase trends; I engineer them. Every cut, every hook, every thumbnail has one job: <b>hold attention and turn it into real leads.</b></p>
-        <p class="pull">i'm not selling edits.<br>i'm selling <span>growth.</span></p>
+        <p class="pull">I'm not selling edits.<br>I'm selling <span>growth.</span></p>
       </div>
       <div class="stats">
-        <div class="stat"><span class="n">4x</span><div><h4>MSME Certified</h4><p>Video, Design, IG Growth &amp; AI</p></div></div>
-        <div class="stat"><span class="n">360°</span><div><h4>Full Content Stack</h4><p>Script → Edit → Thumbnail → Growth</p></div></div>
-        <div class="stat"><span class="n">100%</span><div><h4>Organic Focus</h4><p>Retention &amp; real leads, no fake numbers</p></div></div>
+        <div class="stat reveal"><span class="n">4x</span><div><h4>MSME Certified</h4><p>Video, Design, IG Growth &amp; AI</p></div></div>
+        <div class="stat reveal"><span class="n">360°</span><div><h4>Full Content Stack</h4><p>Script → Edit → Thumbnail → Growth</p></div></div>
+        <div class="stat reveal"><span class="n">100%</span><div><h4>Organic Focus</h4><p>Retention &amp; real leads, no fake numbers</p></div></div>
       </div>
     </div>
   </section>
 
   <!-- CREDENTIALS -->
   <section class="blk" id="credentials">
-    <div class="shead">
-      <span class="tagline">proof &gt; promises</span>
-      <h2>certified. <span class="hl">literally.</span></h2>
-      <p class="sub">four MSME certificates, issued by iDigitalPreneur. zoom in, they're real.</p>
+    <div class="shead reveal">
+      <div><p class="kick">05 — Credentials</p><h2>Certified. <span class="gray">Literally.</span></h2></div>
+      <p class="note">Four MSME certificates, issued by iDigitalPreneur.</p>
     </div>
     <div class="grid2">
-      <div class="card"><img src="certs/mobile-editing.jpg" alt="Mobile Video Editing certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>mobile video editing</h3><p><span>certificate of appreciation</span><b>13 oct 2026</b></p></div></div>
-      <div class="card"><img src="certs/canva.jpg" alt="Design Smarter with Canva certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>design smarter with canva</h3><p><span>certificate of appreciation</span><b>30 nov 2026</b></p></div></div>
-      <div class="card"><img src="certs/instagram.jpg" alt="Advanced Instagram Course 2.0 certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>advanced instagram course 2.0</h3><p><span>certificate of appreciation</span><b>1 dec 2026</b></p></div></div>
-      <div class="card"><img src="certs/ai.jpg" alt="AI Foundations and Ecosystem certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>ai foundations &amp; ecosystem</h3><p><span>certificate of appreciation</span><b>1 dec 2026</b></p></div></div>
+      <div class="card reveal"><img src="certs/mobile-editing.jpg" alt="Mobile Video Editing certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>Mobile Video Editing</h3><p><span>Certificate of Appreciation</span><b>13 Oct 2026</b></p></div></div>
+      <div class="card reveal"><img src="certs/canva.jpg" alt="Design Smarter with Canva certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>Design Smarter with Canva</h3><p><span>Certificate of Appreciation</span><b>30 Nov 2026</b></p></div></div>
+      <div class="card reveal"><img src="certs/instagram.jpg" alt="Advanced Instagram Course 2.0 certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>Advanced Instagram Course 2.0</h3><p><span>Certificate of Appreciation</span><b>1 Dec 2026</b></p></div></div>
+      <div class="card reveal"><img src="certs/ai.jpg" alt="AI Foundations and Ecosystem certificate" style="aspect-ratio:799/579;object-position:center"><div class="cb"><h3>AI Foundations &amp; Ecosystem</h3><p><span>Certificate of Appreciation</span><b>1 Dec 2026</b></p></div></div>
     </div>
 
-    <div class="contact" id="contact">
-      <span class="hand" style="font-size:25px;color:var(--yellow)">open for projects + monthly retainers</span>
-      <h2 style="margin-top:8px">let's make your<br>content <span>unscrollable.</span></h2>
-      <p>tell me about your page. first step is one message — that's it.</p>
+    <div class="contact reveal" id="contact">
+      <p class="kick">Available for projects &amp; monthly retainers</p>
+      <h2>Let's make your content<br><span class="gray">unscrollable.</span></h2>
+      <p>Tell me about your page. First step is one message — that's it.</p>
       <div class="btnrow">
-        <a class="btn pop" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20work%20with%20you%20on%20my%20content." target="_blank" rel="noopener">whatsapp · +91 70280 89021</a>
-        <a class="btn" href="https://www.instagram.com/vinaywaghamare_/" target="_blank" rel="noopener">instagram ↗</a>
+        <a class="btn" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20start%20a%20project%20with%20you." target="_blank" rel="noopener">Start a project <span class="arr">→</span></a>
+        <a class="btn ghost" href="https://www.instagram.com/vinaywaghamare_/" target="_blank" rel="noopener">Instagram ↗</a>
       </div>
     </div>
   </section>
 
   <footer>
-    © 2026 vinayak waghmare · built for organic growth · portfolio by rohan nanda<br>
-    <span class="hand">made with a phone, obviously.</span>
+    <span>© 2026 Vinayak Waghmare · Built for organic growth</span>
+    <span>Portfolio by Rohan Nanda · WhatsApp +91 70280 89021</span>
   </footer>
 </div>
 
-<a class="wa-float" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20work%20with%20you%20on%20my%20content." target="_blank" rel="noopener">hire me on whatsapp →</a>
+<a class="wa-float" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20start%20a%20project%20with%20you." target="_blank" rel="noopener">Start a project →</a>
 
 <script>
 (function(){
-  var t=document.getElementById('ttrack');
-  if(t){ t.innerHTML += t.innerHTML; }
+  // live local clock (IST)
+  var clock=document.getElementById('clock');
+  function tick(){
+    try{
+      var now=new Date();
+      var t=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true}).format(now);
+      var d=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'long',year:'numeric'}).format(now);
+      clock.textContent='Local time  '+t.toLowerCase()+'  ·  '+d;
+    }catch(e){}
+  }
+  tick(); setInterval(tick,30000);
+
+  // notebook role flipper
+  var roles=['Video Editor','Thumbnail Designer','Growth Strategist','AI Motion Artist','Content Creator'];
+  var el=document.getElementById('roleText'), count=document.getElementById('roleCount'), dots=document.getElementById('roleDots');
+  roles.forEach(function(_,i){ var d=document.createElement('i'); if(i===0)d.className='on'; dots.appendChild(d); });
+  var idx=0;
+  setInterval(function(){
+    el.classList.add('out');
+    setTimeout(function(){
+      idx=(idx+1)%roles.length;
+      el.textContent=roles[idx];
+      count.textContent=('0'+(idx+1))+' / 05';
+      Array.prototype.forEach.call(dots.children,function(d,i){ d.className=(i===idx?'on':''); });
+      el.classList.remove('out');
+    },330);
+  },2400);
+
+  // scroll reveal
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(n){ io.observe(n); });
 })();
 </script>
 </body>
