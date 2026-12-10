@@ -102,6 +102,39 @@ section.blk{padding:64px 0 6px}
 .contact p{color:var(--body);margin:14px auto 26px;max-width:52ch}
 .contact .btnrow{justify-content:center}
 footer{padding:26px 0 36px;color:var(--faint);font-size:12.5px;text-align:center;letter-spacing:.1em;text-transform:uppercase}
+/* catchy layer */
+.mark-hl{background:linear-gradient(transparent 58%,#ffd400 58%,#ffd400 92%,transparent 92%);padding:0 2px}
+.fig{position:relative}
+.spin-badge{position:absolute;top:-34px;left:-34px;width:118px;height:118px;z-index:3}
+.spin-badge svg{width:100%;height:100%;animation:spin 14s linear infinite}
+.spin-badge text{font-family:Inter,sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.32em;fill:var(--ink)}
+.spin-badge .core{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin-badge svg{animation:none}}
+@media(max-width:840px){.spin-badge{left:auto;right:-8px;top:-30px;width:100px;height:100px}}
+.coverlines{margin-top:26px;border-top:1px solid var(--hair)}
+.coverlines li{list-style:none;padding:9px 0;border-bottom:1px solid var(--hair);font-size:14.5px;color:var(--body);display:flex;gap:10px;align-items:baseline}
+.coverlines li b{font-family:Fraunces,Georgia,serif;font-style:italic;color:var(--gold);font-size:16px;white-space:nowrap}
+.band{background:var(--ink);color:var(--paper);margin:44px calc(50% - 50vw) 0;padding:26px 20px;text-align:center}
+.band p{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(26px,4.6vw,42px);line-height:1.15}
+.band p span{color:#ffd400}
+.band small{display:block;margin-top:8px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:#b9b2a2;font-family:Inter,sans-serif;font-style:normal}
+.cover-story{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--ink);padding:30px;margin-bottom:36px}
+@media(max-width:760px){.cover-story{grid-template-columns:1fr}}
+.cover-story img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:center 20%;border:1px solid var(--ink)}
+.cover-story .big{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(56px,8vw,88px);line-height:1;color:var(--ink)}
+.cover-story .big span{color:var(--gold)}
+.cover-story h3{font-family:Fraunces,Georgia,serif;font-size:26px;margin:8px 0 6px}
+.cover-story p{color:var(--body);font-size:15px;max-width:46ch}
+.sticker{display:inline-block;background:#ffd400;border:1.5px solid var(--ink);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;transform:rotate(-3deg)}
+.workitem{position:relative}
+.workitem img{transition:transform .25s ease,filter .25s ease;filter:saturate(.92)}
+.workitem a:hover img{transform:rotate(-1deg) scale(1.015);filter:saturate(1.08)}
+.workitem .tag{position:absolute;top:12px;left:-6px;z-index:2}
+.pullquote{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(24px,3.6vw,34px);line-height:1.3;border-left:4px solid #ffd400;padding:6px 0 6px 22px;margin-top:30px}
+.pullquote span{color:var(--gold)}
+.wa-float{display:none}
+@media(max-width:760px){.wa-float{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:70;background:var(--ink);color:var(--paper);text-align:center;font-weight:700;font-size:15px;padding:15px;border:1.5px solid var(--ink);box-shadow:4px 4px 0 rgba(22,19,12,.35)}body{padding-bottom:76px}}
 </style>
 </head>
 <body>
@@ -120,14 +153,23 @@ footer{padding:26px 0 36px;color:var(--faint);font-size:12.5px;text-align:center
     <div>
       <p class="kicker rule">Video Editor · Thumbnail Designer · Content Strategist</p>
       <h1>Vinayak<br><em>Waghmare</em></h1>
-      <p class="lede">High-retention edits and scroll-stopping visuals, built for real organic growth.</p>
+      <p class="lede">High-retention edits and <span class="mark-hl">scroll-stopping visuals</span>, built for real organic growth.</p>
       <p class="body">Independent creative portfolio — video editing, thumbnail design, Instagram growth and AI motion, delivered for creators, coaches and brands who want attention that converts.</p>
+      <ul class="coverlines">
+        <li><b>Inside →</b> The reel that crossed 1,500 likes, cut entirely on a phone</li>
+        <li><b>Plus →</b> 5 thumbnails designed to win the click</li>
+        <li><b>And →</b> 4 MSME certificates — video, design, growth &amp; AI</li>
+      </ul>
       <div class="btnrow">
         <a class="btn" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20work%20with%20you%20on%20my%20content." target="_blank" rel="noopener">Hire on WhatsApp</a>
         <a class="btn ghost" href="#edits">See the Work</a>
       </div>
     </div>
     <figure class="fig">
+      <div class="spin-badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><circle cx="60" cy="60" r="58" fill="#ffd400" stroke="#16130c" stroke-width="1.5"/><text><textPath href="#circ">NO PC · JUST SKILL · NO PC · JUST SKILL ·</textPath></text></svg>
+        <div class="core">▶</div>
+      </div>
       <img src="hero.jpg" alt="Vinayak Waghmare">
       <figcaption>Vinayak Waghmare — edits 100% on mobile, mostly in Alight Motion &amp; CapCut Pro.</figcaption>
     </figure>
@@ -141,14 +183,29 @@ footer{padding:26px 0 36px;color:var(--faint);font-size:12.5px;text-align:center
   </dl>
   <p class="toolsline">CapCut Pro <b>·</b> Alight Motion <b>·</b> Canva <b>·</b> Generative AI Motion <b>·</b> Snapseed <b>·</b> Viral Hook Scripting <b>·</b> High-CTR Packaging <b>·</b> Organic Lead Gen</p>
 
+  <div class="band">
+    <p>"No PC. <span>Just skill.</span>"</p>
+    <small>Every edit on this page was cut on a phone</small>
+  </div>
+
   <!-- EDITS -->
   <section class="blk" id="edits">
     <div class="shead">
       <div><p class="kicker">No. 01 — Featured Video Edits</p><h2>Made to <em>hold attention</em></h2></div>
       <p class="note">Real reels · Live on Instagram</p>
     </div>
+    <div class="cover-story">
+      <a href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener"><img src="work/no-pc-needed.jpg" alt="No PC Needed reel"></a>
+      <div>
+        <span class="sticker">Cover Story</span>
+        <p class="big" style="margin-top:14px">1,537<span> likes</span></p>
+        <h3>No PC Needed — Just Pure Skill</h3>
+        <p>His most-loved reel, edited 100% on mobile in Alight Motion. Clean cuts, retention pacing, zero desktop. This is the edit that says what the whole portfolio means.</p>
+        <p style="margin-top:14px"><a class="book" href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener">Watch the reel ↗</a></p>
+      </div>
+    </div>
     <div class="grid3">
-      <div class="workitem"><a href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener"><img class="v" src="work/no-pc-needed.jpg" alt="No PC Needed reel"></a><h3><a href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener">No PC Needed — Just Pure Skill</a></h3><p class="cap"><span>Retention edit · 100% mobile</span><b>1,537 likes</b></p></div>
+      <div class="workitem"><span class="sticker tag">Most Loved</span><a href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener"><img class="v" src="work/no-pc-needed.jpg" alt="No PC Needed reel"></a><h3><a href="https://www.instagram.com/reel/DgMJl_atXtz/" target="_blank" rel="noopener">No PC Needed — Just Pure Skill</a></h3><p class="cap"><span>Retention edit · 100% mobile</span><b>1,537 likes</b></p></div>
       <div class="workitem"><a href="https://www.instagram.com/reel/De60fyzsOfz/" target="_blank" rel="noopener"><img class="v" src="work/freelance-project.jpg" alt="Freelance project edit"></a><h3><a href="https://www.instagram.com/reel/De60fyzsOfz/" target="_blank" rel="noopener">Freelance Project Edit</a></h3><p class="cap"><span>Client reel · Edited on Android</span><b>Watch ↗</b></p></div>
       <div class="workitem"><a href="https://www.instagram.com/reel/De-_ba2Mey0/" target="_blank" rel="noopener"><img class="v" src="work/dreams-come-true.jpg" alt="Dreams Come True reel"></a><h3><a href="https://www.instagram.com/reel/De-_ba2Mey0/" target="_blank" rel="noopener">Dreams Come True</a></h3><p class="cap"><span>Story reel</span><b>156 likes</b></p></div>
       <div class="workitem"><a href="https://www.instagram.com/reel/DfkPRuQMrh_/" target="_blank" rel="noopener"><img class="v" src="work/my-story.jpg" alt="My Story reel"></a><h3><a href="https://www.instagram.com/reel/DfkPRuQMrh_/" target="_blank" rel="noopener">My Story — Student to Editor</a></h3><p class="cap"><span>Personal story reel</span><b>Watch ↗</b></p></div>
@@ -195,7 +252,8 @@ footer{padding:26px 0 36px;color:var(--faint);font-size:12.5px;text-align:center
       <div class="story">
         <p class="first">I'm Vinayak Waghmare — a student turned self-made freelance creative strategist from Maharashtra.</p>
         <p style="margin-top:14px">What started with <b>one phone, free tools, and a stubborn obsession with retention</b> has grown into a complete content system — scripting, editing, thumbnails, and organic growth.</p>
-        <p style="margin-top:12px">I don't chase trends; I engineer them. Every cut, every hook, every thumbnail is built with one goal: <b>hold attention and convert it into real leads.</b> I'm not selling edits. I'm selling growth — the kind that compounds.</p>
+        <p style="margin-top:12px">I don't chase trends; I engineer them. Every cut, every hook, every thumbnail is built with one goal: <b>hold attention and convert it into real leads.</b></p>
+        <blockquote class="pullquote">"I'm not selling edits.<br>I'm selling <span>growth</span> — the kind that compounds."</blockquote>
       </div>
       <div class="stats">
         <div class="stat"><span class="n">4x</span><div><h4>MSME Certified</h4><p>Video, Design, IG Growth &amp; AI</p></div></div>
@@ -231,5 +289,6 @@ footer{padding:26px 0 36px;color:var(--faint);font-size:12.5px;text-align:center
 
   <footer>© 2026 Vinayak Waghmare · Built for organic growth · Portfolio by Rohan Nanda</footer>
 </div>
+<a class="wa-float" href="https://wa.me/917028089021?text=Hi%20Vinayak%2C%20I%20want%20to%20work%20with%20you%20on%20my%20content." target="_blank" rel="noopener">Hire on WhatsApp →</a>
 </body>
 </html>
